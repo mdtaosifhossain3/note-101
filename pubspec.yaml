@@ -61,6 +61,7 @@ dev_dependencies:
   freezed: ^4.0.3
   json_serializable: ^6.15.2
   mocktail: ^1.0.5
+  flutter_launcher_icons: ^0.14.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -93,3 +94,15 @@ flutter:
           weight: 600
         - asset: assets/fonts/HindSiliguri-Bold.ttf
           weight: 700
+
+# Launcher icon. Sources are drawn by tool/generate_app_icon.py; regenerate
+# with: python3 tool/generate_app_icon.py && dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
+  adaptive_icon_background: "#0891B2"
+  adaptive_icon_foreground: assets/icon/app_icon_foreground.png
+  # The sources already keep the card inside the 66 dp safe zone.
+  adaptive_icon_foreground_inset: 0
+  adaptive_icon_monochrome: assets/icon/app_icon_monochrome.png
