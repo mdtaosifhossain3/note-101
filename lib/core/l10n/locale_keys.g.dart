@@ -65,6 +65,8 @@ abstract class LocaleKeys {
   static const settings_themeDark = 'settings.themeDark';
   static const settings_english = 'settings.english';
   static const settings_bangla = 'settings.bangla';
+  static const settings_title = 'settings.title';
+  static const settings_subtitle = 'settings.subtitle';
   static const settings = 'settings';
   static const debug_tooltip = 'debug.tooltip';
   static const debug_title = 'debug.title';

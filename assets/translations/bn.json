@@ -70,7 +70,9 @@
     "themeLight": "লাইট",
     "themeDark": "ডার্ক",
     "english": "English",
-    "bangla": "বাংলা"
+    "bangla": "বাংলা",
+    "title": "সেটিংস",
+    "subtitle": "পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়।"
   },
   "debug": {
     "tooltip": "ডিবাগ সুইচ",

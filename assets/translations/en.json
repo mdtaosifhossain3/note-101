@@ -70,7 +70,9 @@
     "themeLight": "Light",
     "themeDark": "Dark",
     "english": "English",
-    "bangla": "বাংলা"
+    "bangla": "বাংলা",
+    "title": "Settings",
+    "subtitle": "Changes apply right away."
   },
   "debug": {
     "tooltip": "Debug switches",

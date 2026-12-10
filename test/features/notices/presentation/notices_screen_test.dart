@@ -140,6 +140,27 @@ void main() {
     expect(find.text('x.pdf'), findsOneWidget);
   });
 
+  testWidgets('settings sheet switches language and theme live', (
+    tester,
+  ) async {
+    await pumpNoticeApp(tester, repository: repository);
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byTooltip('Settings'));
+    await tester.pumpAndSettle();
+    expect(find.text('Language'), findsOneWidget);
+
+    await tester.tap(find.text('বাংলা'));
+    await tester.pumpAndSettle();
+    expect(find.text('নোটিশ'), findsOneWidget, reason: 'screen behind');
+    expect(find.text('ভাষা'), findsOneWidget, reason: 'sheet re-renders');
+
+    await tester.tap(find.text('ডার্ক'));
+    await tester.pumpAndSettle();
+    final app = tester.widget<MaterialApp>(find.byType(MaterialApp));
+    expect(app.themeMode, ThemeMode.dark);
+  });
+
   testWidgets('renders in Bangla with Bangla digits', (tester) async {
     await pumpNoticeApp(
       tester,

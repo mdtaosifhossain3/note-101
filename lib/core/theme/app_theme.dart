@@ -173,6 +173,27 @@ abstract final class AppTheme {
           borderRadius: BorderRadius.circular(_spacing.radiusMd),
         ),
       ),
+      // Settings choices: the selected segment is filled with the brand
+      // colour so the current choice reads at a glance.
+      segmentedButtonTheme: SegmentedButtonThemeData(
+        style: ButtonStyle(
+          minimumSize: WidgetStatePropertyAll(
+            Size.fromHeight(_spacing.minTouchTarget),
+          ),
+          textStyle: WidgetStatePropertyAll(text.labelLarge),
+          side: WidgetStatePropertyAll(BorderSide(color: scheme.outline)),
+          backgroundColor: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? scheme.primary
+                : scheme.surface,
+          ),
+          foregroundColor: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? scheme.onPrimary
+                : scheme.onSurface,
+          ),
+        ),
+      ),
       progressIndicatorTheme: ProgressIndicatorThemeData(
         color: scheme.primary,
         refreshBackgroundColor: scheme.surface,
