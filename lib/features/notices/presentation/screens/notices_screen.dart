@@ -1,8 +1,8 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/debug/debug_tools.dart';
 import '../../../../core/l10n/locale_keys.g.dart';
 import '../../../../core/theme/theme_context.dart';
 import '../../../settings/presentation/widgets/settings_menu_button.dart';
@@ -60,7 +60,7 @@ class NoticesScreen extends ConsumerWidget {
                   : ref.read(noticeActionsProvider).markAllRead,
               child: Text(context.tr(LocaleKeys.notices_markAllRead)),
             ),
-          if (kDebugMode)
+          if (showDebugTools)
             IconButton(
               tooltip: context.tr(LocaleKeys.debug_tooltip),
               icon: const Icon(Icons.bug_report_outlined),
