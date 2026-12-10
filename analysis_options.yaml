@@ -1,0 +1,25 @@
+# Static analysis: Flutter recommended lints plus a few stricter rules that
+# keep the code base consistent. `flutter analyze` must stay clean.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    always_declare_return_types: true
+    avoid_print: true
+    require_trailing_commas: true
+    sort_child_properties_last: true
+    unawaited_futures: true
+    directives_ordering: true

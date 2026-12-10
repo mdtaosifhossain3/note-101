@@ -1,0 +1,82 @@
+{
+  "app": { "title": "নোটিশ ১০১" },
+  "notices": {
+    "title": "নোটিশ",
+    "markAllRead": "সব পঠিত করুন",
+    "unreadCount": "{count}টি অপঠিত",
+    "listLabel": "নোটিশের তালিকা"
+  },
+  "filters": {
+    "label": "নোটিশ ফিল্টার করুন",
+    "all": "সব",
+    "unread": "অপঠিত"
+  },
+  "categories": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "card": {
+    "new": "নতুন",
+    "unreadLabel": "অপঠিত নোটিশ",
+    "readLabel": "পঠিত নোটিশ",
+    "expandHint": "নোটিশ খুলুন",
+    "collapseHint": "নোটিশ বন্ধ করুন",
+    "attachment": "সংযুক্তি",
+    "openAttachment": "সংযুক্তি খুলুন"
+  },
+  "time": {
+    "justNow": "এইমাত্র",
+    "minutesAgo": "{count} মিনিট আগে",
+    "hoursAgo": "{count} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "states": {
+    "emptyTitle": "এখনো কোনো নোটিশ নেই",
+    "emptyMessage": "স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "caughtUpTitle": "সব পড়া হয়ে গেছে",
+    "caughtUpMessage": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই। চমৎকার!",
+    "categoryEmptyTitle": "এখানে এখনো কিছু নেই",
+    "categoryEmptyMessage": "এই বিভাগে কোনো নোটিশ নেই।",
+    "errorTitle": "নোটিশ লোড করা যায়নি",
+    "errorMessage": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "loadingLabel": "নোটিশ লোড হচ্ছে",
+    "retry": "আবার চেষ্টা"
+  },
+  "toast": {
+    "markReadFailed": "পঠিত করা যায়নি",
+    "markUnreadFailed": "অপঠিত করা যায়নি",
+    "markAllFailed": "সব পঠিত করা যায়নি",
+    "allMarkedRead": "সব নোটিশ পঠিত করা হয়েছে",
+    "markedRead": "পঠিত করা হয়েছে",
+    "markedUnread": "অপঠিত করা হয়েছে",
+    "refreshFailed": "রিফ্রেশ করা যায়নি। আগের নোটিশ দেখানো হচ্ছে।",
+    "attachmentFailed": "সংযুক্তি খোলা যায়নি",
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে নিন"
+  },
+  "swipe": {
+    "markRead": "পঠিত করুন",
+    "markUnread": "অপঠিত করুন"
+  },
+  "settings": {
+    "tooltip": "সেটিংস",
+    "language": "ভাষা",
+    "theme": "থিম",
+    "themeSystem": "সিস্টেম",
+    "themeLight": "লাইট",
+    "themeDark": "ডার্ক"
+  },
+  "debug": {
+    "tooltip": "ডিবাগ সুইচ",
+    "title": "ডিবাগ সুইচ",
+    "subtitle": "প্রতিটি সুইচ পরের মক এপিআই কলকে একবার ভিন্নভাবে চালায়।",
+    "failNextLoad": "পরের লোড ব্যর্থ করুন",
+    "failNextLoadHint": "পরের ফেচ বা রিফ্রেশে এরর অবস্থা দেখাবে।",
+    "failNextSave": "পরের সেভ ব্যর্থ করুন",
+    "failNextSaveHint": "পরের পঠিত বা অপঠিত কল ব্যর্থ হবে, যাতে রোলব্যাক দেখা যায়।",
+    "serveEmpty": "খালি তালিকা দিন",
+    "serveEmptyHint": "মক এপিআই কোনো নোটিশ ছাড়া উত্তর দেবে, খালি অবস্থা দেখাতে।",
+    "reload": "এখনই রিলোড করুন"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "app": { "title": "Notice 101" },
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "unreadCount": "{count} unread",
+    "listLabel": "Notice list"
+  },
+  "filters": {
+    "label": "Filter notices",
+    "all": "All",
+    "unread": "Unread"
+  },
+  "categories": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "card": {
+    "new": "New",
+    "unreadLabel": "Unread notice",
+    "readLabel": "Read notice",
+    "expandHint": "Open notice",
+    "collapseHint": "Close notice",
+    "attachment": "Attachment",
+    "openAttachment": "Open attachment"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{count} min ago",
+    "hoursAgo": "{count} h ago",
+    "yesterday": "Yesterday"
+  },
+  "states": {
+    "emptyTitle": "No notices yet",
+    "emptyMessage": "New notices from your school show up here",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpMessage": "No unread notices right now. Nice work!",
+    "categoryEmptyTitle": "Nothing here yet",
+    "categoryEmptyMessage": "There are no notices in this category.",
+    "errorTitle": "Couldn't load notices",
+    "errorMessage": "Check your connection and try again.",
+    "loadingLabel": "Loading notices",
+    "retry": "Retry"
+  },
+  "toast": {
+    "markReadFailed": "Couldn't mark as read",
+    "markUnreadFailed": "Couldn't mark as unread",
+    "markAllFailed": "Couldn't mark all as read",
+    "allMarkedRead": "All notices marked as read",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread",
+    "refreshFailed": "Couldn't refresh. Showing the last notices.",
+    "attachmentFailed": "Couldn't open the attachment",
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "swipe": {
+    "markRead": "Mark read",
+    "markUnread": "Mark unread"
+  },
+  "settings": {
+    "tooltip": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark"
+  },
+  "debug": {
+    "tooltip": "Debug switches",
+    "title": "Debug switches",
+    "subtitle": "Each switch makes the next mock API call behave differently, once.",
+    "failNextLoad": "Fail the next load",
+    "failNextLoadHint": "Shows the error state on the next fetch or refresh.",
+    "failNextSave": "Fail the next save",
+    "failNextSaveHint": "The next mark read or unread call fails, so you can see the rollback.",
+    "serveEmpty": "Serve an empty list",
+    "serveEmptyHint": "The mock API answers with no notices, to show the empty state.",
+    "reload": "Reload now"
+  }
+}
