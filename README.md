@@ -46,7 +46,6 @@ All screenshots were taken on one phone (Pixel 9 emulator, Android, 1080×2424).
 8. [Testing](#testing)
 9. [What I cut](#what-i-cut)
 10. [With more time](#with-more-time)
-11. [AI usage log](#ai-usage-log)
 
 ---
 
