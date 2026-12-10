@@ -6,6 +6,10 @@ and a failed save rolls back kindly with a **Retry** snackbar.
 
 Everything runs offline against a mock REST API. English and Bangla, light and dark.
 
+**Download the APK: [`release/notice_101-v1.0.0.apk`](release/notice_101-v1.0.0.apk)**
+(Android 7.0+, about 55 MB, installs about 18 MB.) Details in
+[Install the APK](#install-the-apk).
+
 | Notices | Opened in place | Save failed (rollback) |
 |:---:|:---:|:---:|
 | ![Notices](docs/screenshots/02_notices.png) | ![Opened](docs/screenshots/03_notice_opened.png) | ![Rollback](docs/screenshots/04_save_failed_rollback.png) |
@@ -32,7 +36,7 @@ All screenshots were taken on one phone (Pixel 9 emulator, Android, 1080×2424).
 
 ## Contents
 
-1. [How to run](#how-to-run)
+1. [How to run](#how-to-run) · [Install the APK](#install-the-apk)
 2. [Feature checklist](#feature-checklist)
 3. [How to see every state](#how-to-see-every-state)
 4. [Architecture](#architecture)
@@ -64,7 +68,7 @@ Quality gates:
 ```bash
 flutter analyze                      # No issues found
 dart format --set-exit-if-changed lib test
-flutter test                         # 83 tests
+flutter test                         # 85 tests
 ```
 
 After editing a translation file, regenerate the type-safe keys:
@@ -75,6 +79,36 @@ dart run easy_localization:generate -S assets/translations -s en.json \
 ```
 
 No API keys, accounts or network are needed. All data is fictional.
+
+### Install the APK
+
+A ready-made release build is in the repo:
+[`release/notice_101-v1.0.0.apk`](release/notice_101-v1.0.0.apk).
+
+* **Phone:** copy the file over, open it, and allow *Install unknown apps* for
+  your file manager when Android asks.
+* **Emulator or USB device:** `adb install release/notice_101-v1.0.0.apk`
+
+| | |
+|---|---|
+| Version | 1.0.0 (build 1) |
+| Package | `com.notice_board.app` |
+| Min Android | 7.0 (API 24) |
+| ABIs | arm64-v8a, armeabi-v7a, x86_64 (one universal APK) |
+| SHA-256 | `f97d021ac606cc4566a678b6cc33fdc23d546ce02d6d8655c0ee75242a14cec3` |
+
+It is a **release** build with the **debug switches turned on**, so every state in
+the brief can be checked on a phone without a debugger (bug icon in the header).
+Normal release builds hide them; the flag is `showDebugTools` in
+`lib/core/debug/debug_tools.dart`. It is signed with the Flutter debug key, which is
+fine for sideloading but not for the Play Store.
+
+To build it yourself:
+
+```bash
+flutter build apk --release --dart-define=DEBUG_TOOLS=true
+# → build/app/outputs/flutter-apk/app-release.apk
+```
 
 ---
 
@@ -123,8 +157,9 @@ No API keys, accounts or network are needed. All data is fictional.
 
 ## How to see every state
 
-The brief asks for each state to be visually verifiable. In a **debug build** a bug
-icon in the header opens the **Debug switches** sheet.
+The brief asks for each state to be visually verifiable. In a **debug build**, and in
+the [provided APK](#install-the-apk), a bug icon in the header opens the
+**Debug switches** sheet.
 
 | State | How |
 |---|---|
@@ -294,7 +329,7 @@ touch targets, reduced motion, keyed list items, dark-mode contrast) were applie
 
 ## Testing
 
-Written test-first, layer by layer (domain → data → presentation). **83 tests**, all green.
+Written test-first, layer by layer (domain → data → presentation). **85 tests**, all green.
 
 | Suite | What it proves |
 |---|---|
@@ -328,9 +363,4 @@ Written test-first, layer by layer (domain → data → presentation). **83 test
 * A release flavour that removes the mock adapter and debug sheet at compile time, plus a real `ApiClient` with auth interceptors.
 * Animated insertion and removal when filters change (`SliverAnimatedList`).
 
----
 
-## AI usage log
-
-AI tools (Claude Code) were used for this project. Every prompt, in order, is in
-[`docs/AI_PROMPTS.md`](docs/AI_PROMPTS.md).
