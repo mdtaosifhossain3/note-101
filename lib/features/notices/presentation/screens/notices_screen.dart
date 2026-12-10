@@ -36,9 +36,14 @@ class NoticesScreen extends ConsumerWidget {
         title: Row(
           children: [
             Flexible(
-              child: Text(
-                context.tr(LocaleKeys.notices_title),
-                overflow: TextOverflow.ellipsis,
+              // A real heading for screen readers, not just big text.
+              child: Semantics(
+                header: true,
+                child: Text(
+                  context.tr(LocaleKeys.notices_title),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
             ),
             SizedBox(width: spacing.sm),

@@ -37,6 +37,20 @@ void main() {
     expect(badge('2'), findsOneWidget);
   });
 
+  testWidgets('the screen title is a large, bold heading', (tester) async {
+    await pumpNoticeApp(tester, repository: repository);
+    await tester.pumpAndSettle();
+
+    final title = find.text('Notices');
+    final style = DefaultTextStyle.of(tester.element(title)).style;
+    expect(style.fontSize, 26);
+    expect(style.fontWeight, FontWeight.w700);
+    expect(
+      tester.getSemantics(title),
+      matchesSemantics(label: 'Notices', isHeader: true),
+    );
+  });
+
   testWidgets('empty response -> "No notices yet"', (tester) async {
     repository.notices = [];
     await pumpNoticeApp(tester, repository: repository);

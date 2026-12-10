@@ -9,6 +9,10 @@ import 'notice_colors.dart';
 abstract final class AppTheme {
   static const _spacing = AppSpacing();
 
+  /// Height of the screen header (title row). Taller than the 56 dp default
+  /// so the large heading has room to breathe.
+  static const headerHeight = 64.0;
+
   /// Bundled font family (see pubspec.yaml).
   static const fontFamily = 'HindSiliguri';
 
@@ -100,15 +104,23 @@ abstract final class AppTheme {
         bodySmall: text.bodySmall?.copyWith(height: 1.35),
         labelLarge: text.labelLarge?.copyWith(fontWeight: FontWeight.w600),
       ),
-      appBarTheme: AppBarTheme(
+      // Must be AppBarThemeData: since Flutter 3.3x the `AppBarTheme` widget
+      // passed here silently loses its values (the title fell back to 14 sp).
+      appBarTheme: AppBarThemeData(
         backgroundColor: canvas,
         surfaceTintColor: Colors.transparent,
         foregroundColor: scheme.onSurface,
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
+        toolbarHeight: headerHeight,
+        // The screen title is the page heading: large, bold, tight tracking.
         titleTextStyle: text.headlineSmall?.copyWith(
+          fontSize: 26,
+          height: 1.2,
           fontWeight: FontWeight.w700,
+          letterSpacing: -0.3,
+          color: scheme.onSurface,
         ),
       ),
       cardTheme: CardThemeData(
