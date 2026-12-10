@@ -12,6 +12,8 @@ enum NoticeCategory {
 
   /// Parses an API value. Unknown categories fall back to [general] so a new
   /// server-side category never crashes an older app.
-  static NoticeCategory fromKey(String key) => NoticeCategory.values
-      .firstWhere((c) => c.key == key, orElse: () => NoticeCategory.general);
+  static NoticeCategory fromKey(String key) => NoticeCategory.values.firstWhere(
+    (c) => c.key == key,
+    orElse: () => NoticeCategory.general,
+  );
 }

@@ -2,7 +2,7 @@
 
 // ignore_for_file: constant_identifier_names
 
-abstract class  LocaleKeys {
+abstract class LocaleKeys {
   static const app_title = 'app.title';
   static const app = 'app';
   static const notices_title = 'notices.title';
@@ -41,6 +41,7 @@ abstract class  LocaleKeys {
   static const states_errorMessage = 'states.errorMessage';
   static const states_loadingLabel = 'states.loadingLabel';
   static const states_retry = 'states.retry';
+  static const states_errorServerMessage = 'states.errorServerMessage';
   static const states = 'states';
   static const toast_markReadFailed = 'toast.markReadFailed';
   static const toast_markUnreadFailed = 'toast.markUnreadFailed';
@@ -62,6 +63,8 @@ abstract class  LocaleKeys {
   static const settings_themeSystem = 'settings.themeSystem';
   static const settings_themeLight = 'settings.themeLight';
   static const settings_themeDark = 'settings.themeDark';
+  static const settings_english = 'settings.english';
+  static const settings_bangla = 'settings.bangla';
   static const settings = 'settings';
   static const debug_tooltip = 'debug.tooltip';
   static const debug_title = 'debug.title';
@@ -74,5 +77,4 @@ abstract class  LocaleKeys {
   static const debug_serveEmptyHint = 'debug.serveEmptyHint';
   static const debug_reload = 'debug.reload';
   static const debug = 'debug';
-
 }

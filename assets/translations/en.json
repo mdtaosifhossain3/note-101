@@ -1,5 +1,7 @@
 {
-  "app": { "title": "Notice 101" },
+  "app": {
+    "title": "Notice 101"
+  },
   "notices": {
     "title": "Notices",
     "markAllRead": "Mark all read",
@@ -41,7 +43,8 @@
     "errorTitle": "Couldn't load notices",
     "errorMessage": "Check your connection and try again.",
     "loadingLabel": "Loading notices",
-    "retry": "Retry"
+    "retry": "Retry",
+    "errorServerMessage": "Something went wrong on our side. Try again in a moment."
   },
   "toast": {
     "markReadFailed": "Couldn't mark as read",
@@ -65,7 +68,9 @@
     "theme": "Theme",
     "themeSystem": "System",
     "themeLight": "Light",
-    "themeDark": "Dark"
+    "themeDark": "Dark",
+    "english": "English",
+    "bangla": "বাংলা"
   },
   "debug": {
     "tooltip": "Debug switches",

@@ -15,11 +15,7 @@ import '../../../../core/time/clock.dart';
 /// Works with raw JSON maps on purpose: it plays the role of a server, which
 /// knows nothing about the app's DTOs.
 class MockNoticeDatabase {
-  MockNoticeDatabase({
-    required Future<String> Function() loadSeed,
-    required Clock clock,
-  }) : _loadSeed = loadSeed,
-       _clock = clock;
+  MockNoticeDatabase({required this._loadSeed, required this._clock});
 
   final Future<String> Function() _loadSeed;
   final Clock _clock;

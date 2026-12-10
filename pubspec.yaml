@@ -79,3 +79,17 @@ flutter:
     # easy_localization translation files.
     - assets/translations/
 
+
+  # Hind Siliguri: one family designed for Bangla that also covers Latin, so
+  # English and Bangla notices share the same rhythm. SIL OFL (assets/fonts/OFL.txt).
+  fonts:
+    - family: HindSiliguri
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/HindSiliguri-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/HindSiliguri-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/HindSiliguri-Bold.ttf
+          weight: 700

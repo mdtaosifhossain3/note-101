@@ -23,13 +23,11 @@ import 'mock_notice_database.dart';
 ///   with `503`, and can serve an empty list. No random errors.
 class MockNoticeApiAdapter implements HttpClientAdapter {
   MockNoticeApiAdapter({
-    required MockNoticeDatabase database,
+    required this._database,
     required MockFailurePlan failurePlan,
-    required ConnectivityChecker connectivity,
+    required this._connectivity,
     this.config = const MockApiConfig(),
-  }) : _database = database,
-       _plan = failurePlan,
-       _connectivity = connectivity;
+  }) : _plan = failurePlan;
 
   final MockNoticeDatabase _database;
   final MockFailurePlan _plan;
@@ -115,9 +113,8 @@ class MockNoticeApiAdapter implements HttpClientAdapter {
 
   bool _matches(List<String> segments, List<String> expected) =>
       segments.length == expected.length &&
-      Iterable<int>.generate(
-        expected.length,
-      ).every((i) => segments[i] == expected[i]);
+      Iterable<int>.generate(expected.length)
+          .every((i) => segments[i] == expected[i]);
 
   ResponseBody _unavailable() => _error(
     503,
@@ -125,12 +122,10 @@ class MockNoticeApiAdapter implements HttpClientAdapter {
     'Simulated failure from the debug switch.',
   );
 
-  ResponseBody _error(int status, String code, String message) => _json(
-    status,
-    {
-      'error': {'code': code, 'message': message},
-    },
-  );
+  ResponseBody _error(int status, String code, String message) =>
+      _json(status, {
+        'error': {'code': code, 'message': message},
+      });
 
   ResponseBody _json(int status, Object body) => ResponseBody.fromString(
     jsonEncode(body),

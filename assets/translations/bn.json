@@ -1,5 +1,7 @@
 {
-  "app": { "title": "নোটিশ ১০১" },
+  "app": {
+    "title": "নোটিশ ১০১"
+  },
   "notices": {
     "title": "নোটিশ",
     "markAllRead": "সব পঠিত করুন",
@@ -41,7 +43,8 @@
     "errorTitle": "নোটিশ লোড করা যায়নি",
     "errorMessage": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
     "loadingLabel": "নোটিশ লোড হচ্ছে",
-    "retry": "আবার চেষ্টা"
+    "retry": "আবার চেষ্টা",
+    "errorServerMessage": "আমাদের দিকে একটি সমস্যা হয়েছে। একটু পরে আবার চেষ্টা করুন।"
   },
   "toast": {
     "markReadFailed": "পঠিত করা যায়নি",
@@ -65,7 +68,9 @@
     "theme": "থিম",
     "themeSystem": "সিস্টেম",
     "themeLight": "লাইট",
-    "themeDark": "ডার্ক"
+    "themeDark": "ডার্ক",
+    "english": "English",
+    "bangla": "বাংলা"
   },
   "debug": {
     "tooltip": "ডিবাগ সুইচ",

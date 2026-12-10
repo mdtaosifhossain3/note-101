@@ -98,9 +98,7 @@ void main() {
         NoticeApiPaths.notices,
         queryParameters: {'filter': 'unread'},
       );
-      expect((unread.data!['notices'] as List).map((n) => n['id']), [
-        'n_003',
-      ]);
+      expect((unread.data!['notices'] as List).map((n) => n['id']), ['n_003']);
     });
 
     test('404 for an unknown notice', () async {

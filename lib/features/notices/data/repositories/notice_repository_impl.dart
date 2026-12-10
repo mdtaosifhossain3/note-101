@@ -20,10 +20,9 @@ import '../mappers/notice_mapper.dart';
 ///   failed save never leaves a "read" flag behind.
 class NoticeRepositoryImpl implements NoticeRepository {
   NoticeRepositoryImpl({
-    required NoticeRemoteDataSource remote,
+    required this._remote,
     required NoticeReadStateStore readStateStore,
-  }) : _remote = remote,
-       _store = readStateStore;
+  }) : _store = readStateStore;
 
   final NoticeRemoteDataSource _remote;
   final NoticeReadStateStore _store;

@@ -9,6 +9,9 @@ import 'notice_colors.dart';
 abstract final class AppTheme {
   static const _spacing = AppSpacing();
 
+  /// Bundled font family (see pubspec.yaml).
+  static const fontFamily = 'HindSiliguri';
+
   static ThemeData light() => _build(
     brightness: Brightness.light,
     scheme: const ColorScheme(
@@ -70,6 +73,7 @@ abstract final class AppTheme {
     final base = ThemeData(
       useMaterial3: true,
       brightness: brightness,
+      fontFamily: fontFamily,
       colorScheme: scheme,
     );
     final text = base.textTheme.apply(
@@ -124,9 +128,7 @@ abstract final class AppTheme {
         checkmarkColor: scheme.onPrimary,
         showCheckmark: false,
         labelStyle: text.labelLarge?.copyWith(color: scheme.onSurface),
-        secondaryLabelStyle: text.labelLarge?.copyWith(
-          color: scheme.onPrimary,
-        ),
+        secondaryLabelStyle: text.labelLarge?.copyWith(color: scheme.onPrimary),
         padding: EdgeInsets.symmetric(horizontal: _spacing.xs),
       ),
       textButtonTheme: TextButtonThemeData(
